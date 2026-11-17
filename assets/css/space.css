@@ -50,6 +50,9 @@ p, li { font-size:1.08rem; color:#e6e2fa; }
 b, strong { color:#fff; }
 a { color:var(--cyan); text-decoration:none; border-bottom:1px solid #7ee8ff55; transition:border-color .2s; }
 a:hover { border-color:var(--cyan); }
+pre { background:var(--panel2); border:1px solid var(--rule); border-left:3px solid var(--cyan); border-radius:10px; padding:1rem 1.2rem; overflow-x:auto; margin:1.1rem 0; line-height:1.55; }
+pre code { background:none; padding:0; font-size:.8rem; color:#d6ecff; }
+.highlight .c, .highlight .c1, .highlight .cm { color:#7f93b0; font-style:italic; } .highlight .k, .highlight .kt, .highlight .kd { color:var(--violet); } .highlight .s, .highlight .s2 { color:var(--gold); } .highlight .mi, .highlight .mf { color:var(--pink); } .highlight .nf { color:var(--cyan); }
 code { background:var(--panel2); color:var(--cyan); padding:.15em .4em; border-radius:4px; font-family:"Space Mono",monospace; font-size:.85em; }
 .chapter-date { font-family:"Space Mono",monospace; font-size:.76rem; letter-spacing:.08em; color:var(--muted); margin:-.6rem 0 1.4rem; text-transform:uppercase; }
 hr { border:none; border-top:1px solid var(--rule); margin:2rem 0; }
