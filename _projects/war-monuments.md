@@ -36,7 +36,7 @@ scripts:
 <video controls preload="metadata" playsinline poster="{{ site.baseurl }}/assets/images/monuments/walkthrough-poster.jpg" aria-label="War Monuments in the Islamic World walkthrough, about 2 minutes">
 <source src="{{ site.baseurl }}/assets/videos/war-monuments-walkthrough.mp4" type="video/mp4">
 </video>
-<figcaption>Walkthrough (about 2 minutes, sound on): the entrance sign, all 12 bays, two signs opened full screen, and the four sound buttons.</figcaption>
+<figcaption>Walkthrough (2:01, sound on): the entrance sign, all 12 bays, two signs opened full screen, and the four sound buttons.</figcaption>
 </figure>
 
 <h2 id="summary" class="reveal">Summary</h2>
@@ -53,21 +53,22 @@ scripts:
 <h2 id="bays" class="reveal">The 12 Bays</h2>
 
 <p class="reveal">Walk straight down the carpet. Each bay is one war, and each sign is clickable.</p>
-<p class="legend reveal"><span><i style="background:var(--lost)"></i>Lost (left wall)</span><span><i style="background:var(--gained)"></i>Gained (right wall)</span><span><i style="background:var(--cyan)"></i>Sound station</span></p>
+<p class="legend reveal"><span><i style="background:var(--lost)"></i>Lost (left wall)</span><span><i style="background:var(--gained)"></i>Gained (right wall)</span><span style="color:var(--cyan)">&#9835; Sound station</span></p>
 
-<div class="bays reveal">
-  <div class="bay"><span class="n">Bay 1 · 630</span><h3>Conquest of Mecca</h3><div class="pair"><span class="l">Idols and paintings of the Kaaba</span><span class="g">The emptied Kaaba</span></div></div>
-  <div class="bay"><span class="n">Bay 2 · 630s to 710s</span><h3>Arab Conquest of Iran</h3><div class="pair"><span class="l">The Persian kings (Shahnama of Rostam)</span><span class="g">The Six Kings fresco, Qusayr Amra</span></div></div>
-  <div class="bay"><span class="n">Bay 3 · 680</span><h3>Karbala</h3><div class="pair"><span class="l">Shrine of Imam Husayn</span><span class="g">Coffeehouse painting of Karbala</span></div><span class="snd">Tea pour</span></div>
-  <div class="bay"><span class="n">Bay 4 · 1099 to 1187</span><h3>The Crusades</h3><div class="pair"><span class="l">Nur al-Din's minbar (burned 1969)</span><span class="g">The 2007 replica minbar</span></div></div>
-  <div class="bay"><span class="n">Bay 5 · 1258</span><h3>Mongol Sack of Baghdad</h3><div class="pair"><span class="l">The libraries of Baghdad (an empty plinth)</span><span class="g">The Great Mongol Shahnama</span></div></div>
-  <div class="bay"><span class="n">Bay 6 · 1370s to 1405</span><h3>Timur's Campaigns</h3><div class="pair"><span class="l">Umayyad Mosque, Damascus</span><span class="g">Bibi-Khanym Mosque, Samarkand</span></div></div>
-  <div class="bay"><span class="n">Bay 7 · 1453</span><h3>Fall of Constantinople</h3><div class="pair"><span class="l">The Deesis mosaic</span><span class="g">Hagia Sophia as a mosque</span></div><span class="snd">Byzantine chant to adhan</span></div>
-  <div class="bay"><span class="n">Bay 8 · 1514</span><h3>Battle of Chaldiran</h3><div class="pair"><span class="l">The Safavid army</span><span class="g">The Chaldiran mural, Isfahan</span></div></div>
-  <div class="bay"><span class="n">Bay 9 · 1975 to 1990</span><h3>Lebanese Civil War</h3><div class="pair"><span class="l">The Martyrs' Statue, undamaged</span><span class="g">The statue with its bullet holes kept</span></div><span class="snd">Shelling in Beirut</span></div>
-  <div class="bay"><span class="n">Bay 10 · 2001</span><h3>Afghanistan</h3><div class="pair"><span class="l">The Bamiyan Buddhas</span><span class="g">The empty niche</span></div><span class="snd">Dynamite at Bamiyan</span></div>
-  <div class="bay"><span class="n">Bay 11 · 2011 onward</span><h3>Syria</h3><div class="pair"><span class="l">Minaret of the Great Mosque of Aleppo</span><span class="g">"Monument" by Manaf Halbouni</span></div></div>
-  <div class="bay"><span class="n">Bay 12 · 2014 to 2017</span><h3>Iraq and ISIS</h3><div class="pair"><span class="l">The al-Hadba minaret</span><span class="g">The rebuilt al-Hadba, 2025</span></div></div>
+<div class="bay-table reveal" role="table">
+  <div class="bt-row bt-head" role="row"><span>Bay</span><span>War</span><span class="lh">Lost</span><span class="gh">Gained</span></div>
+  <div class="bt-row" role="row"><span class="bt-n"><b>1</b>630</span><span class="bt-war">Conquest of Mecca</span><span class="bt-l">Idols and paintings of the Kaaba</span><span class="bt-g">The emptied Kaaba</span></div>
+  <div class="bt-row" role="row"><span class="bt-n"><b>2</b>630s to 710s</span><span class="bt-war">Arab Conquest of Iran</span><span class="bt-l">The Persian kings (Shahnama of Rostam)</span><span class="bt-g">The Six Kings fresco, Qusayr Amra</span></div>
+  <div class="bt-row" role="row"><span class="bt-n"><b>3</b>680</span><span class="bt-war">Karbala<em class="snd">&#9835; Tea pour</em></span><span class="bt-l">Shrine of Imam Husayn</span><span class="bt-g">Coffeehouse painting of Karbala</span></div>
+  <div class="bt-row" role="row"><span class="bt-n"><b>4</b>1099 to 1187</span><span class="bt-war">The Crusades</span><span class="bt-l">Nur al-Din's minbar (burned 1969)</span><span class="bt-g">The 2007 replica minbar</span></div>
+  <div class="bt-row" role="row"><span class="bt-n"><b>5</b>1258</span><span class="bt-war">Mongol Sack of Baghdad</span><span class="bt-l">The libraries of Baghdad (an empty plinth)</span><span class="bt-g">The Great Mongol Shahnama</span></div>
+  <div class="bt-row" role="row"><span class="bt-n"><b>6</b>1370s to 1405</span><span class="bt-war">Timur's Campaigns</span><span class="bt-l">Umayyad Mosque, Damascus</span><span class="bt-g">Bibi-Khanym Mosque, Samarkand</span></div>
+  <div class="bt-row" role="row"><span class="bt-n"><b>7</b>1453</span><span class="bt-war">Fall of Constantinople<em class="snd">&#9835; Byzantine chant to adhan</em></span><span class="bt-l">The Deesis mosaic</span><span class="bt-g">Hagia Sophia as a mosque</span></div>
+  <div class="bt-row" role="row"><span class="bt-n"><b>8</b>1514</span><span class="bt-war">Battle of Chaldiran</span><span class="bt-l">The Safavid army</span><span class="bt-g">The Chaldiran mural, Isfahan</span></div>
+  <div class="bt-row" role="row"><span class="bt-n"><b>9</b>1975 to 1990</span><span class="bt-war">Lebanese Civil War<em class="snd">&#9835; Shelling in Beirut</em></span><span class="bt-l">The Martyrs' Statue, undamaged</span><span class="bt-g">The statue with its bullet holes kept</span></div>
+  <div class="bt-row" role="row"><span class="bt-n"><b>10</b>2001</span><span class="bt-war">Afghanistan<em class="snd">&#9835; Dynamite at Bamiyan</em></span><span class="bt-l">The Bamiyan Buddhas</span><span class="bt-g">The empty niche</span></div>
+  <div class="bt-row" role="row"><span class="bt-n"><b>11</b>2011 onward</span><span class="bt-war">Syria</span><span class="bt-l">Minaret of the Great Mosque of Aleppo</span><span class="bt-g">"Monument" by Manaf Halbouni</span></div>
+  <div class="bt-row" role="row"><span class="bt-n"><b>12</b>2014 to 2017</span><span class="bt-war">Iraq and ISIS</span><span class="bt-l">The al-Hadba minaret</span><span class="bt-g">The rebuilt al-Hadba, 2025</span></div>
 </div>
 
 <h2 id="features" class="reveal">Features</h2>
