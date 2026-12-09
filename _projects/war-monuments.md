@@ -14,6 +14,8 @@ links:
   - label: Enter the hall
     url: https://verse.mud.foundation/eKi2XUQ
     primary: true
+  - label: Back to the class portal
+    url: https://verse.mud.foundation/fxCYMG6
 sections:
   - {id: watch, label: Watch}
   - {id: summary, label: Summary}
